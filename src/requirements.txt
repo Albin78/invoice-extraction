@@ -1,0 +1,11 @@
+
+paddlepaddle
+paddleocr
+pymupdf
+Pillow
+numpy
+python-dotenv
+pdf2image
+fastapi
+python-multipart
+uvicorn
